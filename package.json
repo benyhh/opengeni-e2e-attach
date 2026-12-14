@@ -2,5 +2,5 @@
   "name": "opengeni-e2e-attach",
   "private": true,
   "engines": { "node": ">=24" },
-  "scripts": { "test": "node -e \"const [major] = process.versions.node.split(\x27.\x27); if (Number(major) < 24) { console.error(\x27needs Node 24, got \x27 + process.version); process.exit(1) } console.log(\x27ok on \x27 + process.version)\"" }
+  "scripts": { "test": "node check-node.js" }
 }
